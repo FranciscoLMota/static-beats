@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bee: #FEC800;
+  --font-clash: "ClashDisplay", sans-serif; 
+  --font-plank: "Plank", sans-serif; 
+  --font-chillax: "Chillax", sans-serif; 
+}
+
+
+@font-face {
+  font-family: 'ClashDisplay';
+  src: url(/fonts/ClashDisplay.ttf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Plank';
+  src: url(/fonts/plank.ttf) format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  
+}
+
+:root {
+  cursor: url(/cursor/cursor.cur), auto;
+}
+
+::selection {
+  background-color: #56827e; 
+
+}
